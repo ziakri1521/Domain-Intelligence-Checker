@@ -25,9 +25,7 @@ A Windows desktop application for bulk domain registration and hosting/network l
 - Clear the current result list
 - Export results to CSV and Excel
 
-## Screenshots
 
-Screenshots can be added here after the interface is finalized.
 
 ## Requirements
 
