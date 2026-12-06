@@ -1,0 +1,4 @@
+google.com
+microsoft.com
+cloudflare.com
+github.com
